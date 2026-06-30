@@ -1,0 +1,12 @@
+{
+  "name": "axionvisuals-support-bot",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node support-bot.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
